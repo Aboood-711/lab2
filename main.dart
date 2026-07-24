@@ -5,6 +5,7 @@ void main(){
 
     paymethode = new JwallyMethod();
     paymethode.Pay(50.0);
+    print("Payment completed successfully");
 
 }
 
